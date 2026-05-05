@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Contact – RNT Steel Detail</title>
+    <meta name="description" content="Contact RNT Steel Detail for your steel detailing needs. Located in Houston, Texas.">
+    <link rel="icon" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<section class="page-hero"><div class="container"><h1><span class="gradient-text">Contact</span> Us</h1><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div></div></section>
+
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Let's Build <span class="gradient-text">Together</span></h2>
+                <p>Get in touch with us today to discuss your steel detailing requirements and take your project to new heights. Let's build a stronger future together.</p>
+                <div class="contact-details">
+                    <div class="contact-item"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div><h4>Texas Office</h4><p>17350 State Highway 249, Ste 220,<br>Houston, Texas 77064, US</p></div></div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><div><h4>Call Us</h4><p><a href="tel:+19403382006">+1 (940) 338-2006</a></p></div></div>
+                    <div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div><h4>Email Us</h4><p><a href="mailto:sales@rntsteeldetail.com">sales@rntsteeldetail.com</a></p></div></div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/rnt-steel-detailing-inc" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/+14092230421" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrap">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm" action="https://formsubmit.co/sales@rntsteeldetail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Contact from RNT Steel Website">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="">
+                    <div class="form-group"><input type="text" name="name" placeholder="Your Name *" required><i class="fas fa-user"></i></div>
+                    <div class="form-group"><input type="email" name="email" placeholder="Your Email *" required><i class="fas fa-envelope"></i></div>
+                    <div class="form-group"><input type="text" name="subject" placeholder="Subject *" required><i class="fas fa-tag"></i></div>
+                    <div class="form-group"><textarea name="message" placeholder="Your Message" rows="5" required></textarea><i class="fas fa-comment"></i></div>
+                    <button type="submit" id="submitBtn" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map -->
+<section style="padding:0;height:400px">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.5!2d-95.53281!3d29.94106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640d0619d3d4e8d%3A0x2c5c6d86e94e0b9e!2s17350%20TX-249%20Suite%20220%2C%20Houston%2C%20TX%2077064!5e0!3m2!1sen!2sus!4v1699000000000" width="100%" height="400" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+<script>
+initShared('contact');
+// Set _next to redirect back to this page after submission
+document.querySelector('input[name="_next"]').value = window.location.href;
+
+// Visual feedback on submit
+document.getElementById('contactForm').addEventListener('submit', function() {
+    const btn = document.getElementById('submitBtn');
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+    btn.disabled = true;
+});
+</script>
+</body>
+</html>
